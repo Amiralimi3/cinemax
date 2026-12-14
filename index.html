@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="CineMax — سینما، سریال و تازه‌های دنیای فیلم">
+<title>CineMax | سینما و اخبار</title>
+<style>
+:root{color-scheme:dark;--bg:#0b0d14;--panel:#151925;--muted:#aab1c3;--accent:#f5b82e;--line:#252c3b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f5f6fa;font-family:Tahoma,Arial,sans-serif;line-height:1.7}
+header{position:sticky;top:0;background:#0b0d14ee;border-bottom:1px solid var(--line);backdrop-filter:blur(12px);z-index:2}
+nav{max-width:1100px;margin:auto;padding:14px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.logo{font-size:25px;font-weight:900;color:var(--accent);margin-inline-end:auto}a{color:inherit;text-decoration:none}
+button,input{font:inherit;border:1px solid var(--line);border-radius:10px;padding:9px 13px;background:var(--panel);color:white}
+button{cursor:pointer}button:hover{border-color:var(--accent)}
+main{max-width:1100px;margin:30px auto;padding:0 20px}
+.hero{padding:42px 28px;border:1px solid var(--line);border-radius:22px;background:radial-gradient(circle at 85% 20%,#44320e 0,transparent 35%),linear-gradient(130deg,#1b2030,#10131d)}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.25;margin:0 0 12px}.hero p,.muted{color:var(--muted)}
+section{margin:34px 0}.section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.poster{height:150px;display:grid;place-items:center;background:linear-gradient(135deg,#252d43,#503a17);font-size:42px}
+.card-body{padding:15px}.tag{color:var(--accent);font-size:13px}
+.news{padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--panel);margin:12px 0}
+footer{border-top:1px solid var(--line);padding:24px;text-align:center;color:var(--muted)}
+.notice{border:1px dashed #7b6125;padding:13px;border-radius:12px;color:#e9d39b}
+[dir=ltr] nav,[dir=ltr] .section-head{text-align:left}
+@media(max-width:600px){nav{gap:10px}.hero{padding:28px 20px}}
+</style>
+</head>
+<body>
+<header><nav>
+<a class="logo" href="#">CineMax</a>
+<a href="#movies" data-fa="فیلم‌ها" data-en="Movies">فیلم‌ها</a>
+<a href="#news" data-fa="اخبار" data-en="News">اخبار</a>
+<input id="search" type="search" placeholder="جستجو..." aria-label="جستجو">
+<button id="lang" type="button">English</button>
+</nav></header>
+<main>
+<div class="hero">
+<div class="tag">CINEMAX</div>
+<h1 data-fa="دنیای سینما، یک‌جا" data-en="Your world of cinema">دنیای سینما، یک‌جا</h1>
+<p data-fa="فیلم‌ها، سریال‌ها و تازه‌ترین خبرهای سینما را در CineMax دنبال کنید." data-en="Discover movies, series and the latest cinema news on CineMax.">فیلم‌ها، سریال‌ها و تازه‌ترین خبرهای سینما را در CineMax دنبال کنید.</p>
+<a href="#movies"><button data-fa="دیدن فیلم‌ها" data-en="Explore movies">دیدن فیلم‌ها</button></a>
+</div>
+<section id="movies">
+<div class="section-head"><h2 data-fa="فیلم‌های منتخب" data-en="Featured movies">فیلم‌های منتخب</h2><span class="muted" data-fa="نمونه نمایشی" data-en="Demo content">نمونه نمایشی</span></div>
+<div class="cards" id="movieCards">
+<article class="card"><div class="poster">🎬</div><div class="card-body"><div class="tag">Adventure</div><h3 data-fa="ماجراجویی بزرگ" data-en="The Great Adventure">ماجراجویی بزرگ</h3><p class="muted" data-fa="نمونه نمایشی؛ هنوز فیلمی برای پخش اضافه نشده است." data-en="Demo entry; no movie stream has been added yet.">نمونه نمایشی؛ هنوز فیلمی برای پخش اضافه نشده است.</p></div></article>
+<article class="card"><div class="poster">🌌</div><div class="card-body"><div class="tag">Sci-Fi</div><h3 data-fa="فراتر از ستاره‌ها" data-en="Beyond the Stars">فراتر از ستاره‌ها</h3><p class="muted" data-fa="نمونه نمایشی؛ هنوز فیلمی برای پخش اضافه نشده است." data-en="Demo entry; no movie stream has been added yet.">نمونه نمایشی؛ هنوز فیلمی برای پخش اضافه نشده است.</p></div></article>
+<article class="card"><div class="poster">🕵️</div><div class="card-body"><div class="tag">Mystery</div><h3 data-fa="راز نیمه‌شب" data-en="Midnight Mystery">راز نیمه‌شب</h3><p class="muted" data-fa="نمونه نمایشی؛ هنوز فیلمی برای پخش اضافه نشده است." data-en="Demo entry; no movie stream has been added yet.">نمونه نمایشی؛ هنوز فیلمی برای پخش اضافه نشده است.</p></div></article>
+</div>
+</section>
+<section id="news">
+<h2 data-fa="تازه‌های سینما" data-en="Cinema news">تازه‌های سینما</h2>
+<div class="news"><strong data-fa="به CineMax خوش آمدید" data-en="Welcome to CineMax">به CineMax خوش آمدید</strong><p class="muted" data-fa="این بخش برای انتشار خبرهای سینمایی آماده شده است. خبرها را بعداً از پنل مدیریت یا منبع معتبر اضافه کنید." data-en="This section is ready for cinema news. Add verified stories later through an admin system or trusted source.">این بخش برای انتشار خبرهای سینمایی آماده شده است. خبرها را بعداً از پنل مدیریت یا منبع معتبر اضافه کنید.</p></div>
+</section>
+<p class="notice" data-fa="توجه: این نسخه فقط قالب اولیه سایت است. برای پخش فیلم، فقط از آثار دارای مجوز یا واقعاً در مالکیت عمومی استفاده کنید. امکانات مدیریت آنلاین و پایگاه داده هنوز راه‌اندازی نشده‌اند." data-en="Note: This is only the initial website template. Stream only properly licensed or verified public-domain works. Online administration and database features are not set up yet.">توجه: این نسخه فقط قالب اولیه سایت است. برای پخش فیلم، فقط از آثار دارای مجوز یا واقعاً در مالکیت عمومی استفاده کنید. امکانات مدیریت آنلاین و پایگاه داده هنوز راه‌اندازی نشده‌اند.</p>
+</main>
+<footer>© <span id="year"></span> CineMax</footer>
+<script>
+let english=false;
+document.getElementById('lang').addEventListener('click',()=>{
+ english=!english;document.documentElement.lang=english?'en':'fa';document.documentElement.dir=english?'ltr':'rtl';
+ document.querySelectorAll('[data-fa]').forEach(el=>el.textContent=english?el.dataset.en:el.dataset.fa);
+ document.getElementById('lang').textContent=english?'فارسی':'English';
+ document.getElementById('search').placeholder=english?'Search...':'جستجو...';
+});
+document.getElementById('search').addEventListener('input',e=>{
+ const q=e.target.value.trim().toLowerCase();
+ document.querySelectorAll('#movieCards .card').forEach(card=>card.hidden=!card.textContent.toLowerCase().includes(q));
+});
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
